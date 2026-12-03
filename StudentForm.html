@@ -6,7 +6,7 @@
     <title>Form</title>
 </head>
 <body>
-    <form>
+    <form action="index.html">
     <h2><mark>Student Registration Form</mark></h2>
     <hr>
     <table>
@@ -20,17 +20,76 @@
     <tr>
     <td>
     <label for="Middle Name" >Middle Name:</label></td>
-    <td><input type="text" name="mName" id="mName" size="35"/><br/></td
+    <td><input type="text" name="mName" id="mName" size="35"/><br/></td>
     </tr>
     <tr>
     <td>
     <label for="Last Name" >Last Name:</label></td>
-    <td><input type="text" name="lName" id="lName" size="35"/></td><br/>
+    <td><input type="text" name="lName" id="lName" size="35"/></td>
 </tr>
-    
+<tr>
+    <td><label for="Gender">Gender:</label></td>
+<td>
+    <input type="radio" name="gender" id="male" value="male"/>Male
+    <input type="radio" name="gender" id="female" value="female"/>Female
+    <input type="radio" name="gender" id="other" value="other"/>Other
+</td>
+</tr>
+<tr>
+    <td><label for="Date of Birth">Date of Birth:</label></td>
+    <td><input type="date" name="dob" id="dob"/></td>
+</tr>
+<tr>
+    <td><label for="course">Select course you are interested in:</label></td>
+    <td>
+        <select name="course" id="course">
+            
+            <option value="cs">Java Full Stack</option>
+            <option value="it">Data Science</option>
+            <option value="py">Python Full Stack</option>
+        </select>
+    </td>
+</tr>
+<tr>
+    <td><label for="phone">Phone Number:</label></td>
+    <td><input type="tel" name="phone" id="phone" size="35"/></td>
+</tr>
+<tr>
+    <td><label for="password">Password:</label></td>
+    <td><input type="password" name="password" id="password" size="35"/></td>
+</tr>
+<tr>
+    <td><label for ="city">City:</label></td>
+
+    <td>
+        <select name="city" id="city">
+        <option value="mumbai">Mumbai</option>
+        <option value="Pune">Pune</option>
+        <option value="Kolhapur">Kolhapur</option>
+        <option value="bangalore">Bangalore</option>
+    </select>
+</td>
+</tr>
+<tr>
+<td>Qualification:</td>
+<td><input list="Qly" name="Qualification"/>
+<datalist id="Qly">
+    <option>BSC</option>
+    <option>BCOM</option>
+    <option>BA</option>
+    <option>MTECH</option>
+</datalist>
+</td>
+</tr>
+<tr>
+    <td>Enter Address:</td>
+    <td><textarea name="address" id="address" rows="4" cols="35"></textarea></td>
+</tr>
+
     </table>
 
-
+<input type="submit" value="Submit"/>
+<input type="reset" value="Reset"/>
     </form>
 </body>
 </html>
